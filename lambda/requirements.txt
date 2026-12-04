@@ -34,5 +34,5 @@ opentelemetry-instrumentation-wsgi==0.66b2
 
 # Additional APM dependencies
 opentelemetry-instrumentation-botocore==0.66b2
-opentelemetry-instrumentation-logging==0.66b2
+opentelemetry-instrumentation-logging==0.66b3
 opentelemetry-sdk-extension-aws == 2.1.0
