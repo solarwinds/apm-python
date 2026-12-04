@@ -28,7 +28,7 @@ opentelemetry-instrumentation-asyncpg==0.66b2
 opentelemetry-instrumentation-aws-lambda==0.66b2
 opentelemetry-instrumentation-boto3sqs==0.66b2
 opentelemetry-instrumentation-botocore==0.66b2
-opentelemetry-instrumentation-cassandra==0.66b2
+opentelemetry-instrumentation-cassandra==0.66b3
 opentelemetry-instrumentation-celery==0.66b2
 opentelemetry-instrumentation-click==0.66b2
 opentelemetry-instrumentation-confluent-kafka==0.66b2
