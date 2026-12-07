@@ -130,10 +130,10 @@ class SolarWindsConfigurator(_OTelSDKConfigurator):
         )
 
         # Initialize LoggerProvider, log processors, and log exporters.
-        # As of OTel 1.40.0, auto-instrumentation of Python logging (setup_logging_handler)
-        # is handled by opentelemetry-instrumentation-logging via instrumentation, not by the
-        # deprecated LoggingHandler in the SDK. So we pass _init_logging false.
-        _init_logging(log_exporters, resource, setup_logging_handler=False)
+        # As of OTel 1.40.0, auto-instrumentation of Python logging is
+        # handled by opentelemetry-instrumentation-logging via
+        # instrumentation. SDK's LoggingHandler was removed in OTel 1.46.0.
+        _init_logging(log_exporters, resource)
 
         # Set up additional custom SW components
         self._configure_service_entry_span_processor()
