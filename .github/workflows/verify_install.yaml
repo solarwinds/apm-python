@@ -119,6 +119,8 @@ jobs:
             arch: arm64
           - hostname: py3.14-alpine3.23
             arch: arm64
+          - hostname: py3.15-alpine3.23
+            arch: arm64
           # Mutual excludes for arch-specific Amazon hosts
           - hostname: py3.13-amazon2023-arm64
             arch: x64
