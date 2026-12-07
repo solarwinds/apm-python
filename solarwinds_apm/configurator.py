@@ -10,8 +10,6 @@ import math
 import os
 
 from opentelemetry import trace
-from opentelemetry._logs import set_logger_provider
-from opentelemetry._logs._internal import NoOpLoggerProvider
 from opentelemetry.environment_variables import (
     OTEL_METRICS_EXPORTER,
     OTEL_PROPAGATORS,
@@ -19,8 +17,8 @@ from opentelemetry.environment_variables import (
 from opentelemetry.instrumentation.propagators import (
     set_global_response_propagator,
 )
-from opentelemetry.metrics import set_meter_provider
-from opentelemetry.metrics._internal import NoOpMeterProvider
+from opentelemetry.logs import NoOpLoggerProvider, set_logger_provider
+from opentelemetry.metrics import NoOpMeterProvider, set_meter_provider
 from opentelemetry.propagate import set_global_textmap
 from opentelemetry.propagators.composite import CompositePropagator
 from opentelemetry.sdk._configuration import (
