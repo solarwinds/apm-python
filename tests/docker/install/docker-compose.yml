@@ -184,3 +184,42 @@ services:
     << : [*command-install-test, *workdir, *volumes-codebase]
     environment:
       << : *envvars-install-test
+
+  #--------------------------------------------------------------------
+  # Python 3.15
+  #--------------------------------------------------------------------
+
+  py3.15-install-amazon2023-arm64:
+    hostname: "py3.15-amazon2023-arm64"
+    image: "amazon/aws-lambda-python:3.15-arm64"
+    << : [*command-install-test, *workdir, *volumes-codebase]
+    environment:
+      << : *envvars-install-test
+
+  py3.15-install-amazon2023-x86-64:
+    hostname: "py3.15-amazon2023-x86-64"
+    image: "amazon/aws-lambda-python:3.15-x86_64"
+    << : [*command-install-test, *workdir, *volumes-codebase]
+    environment:
+      << : *envvars-install-test
+
+  py3.15-install-debian12:
+    hostname: "py3.15-debian12"
+    image: "python:3.15-bookworm"
+    << : [*command-install-test, *workdir, *volumes-codebase]
+    environment:
+      << : *envvars-install-test
+
+  py3.15-install-debian13:
+    hostname: "py3.15-debian13"
+    image: "python:3.15-trixie"
+    << : [*command-install-test, *workdir, *volumes-codebase]
+    environment:
+      << : *envvars-install-test
+
+  py3.15-install-alpine3.23:
+    hostname: "py3.15-alpine3.23"
+    image: "python:3.15-alpine3.23"
+    << : [*command-install-test, *workdir, *volumes-codebase]
+    environment:
+      << : *envvars-install-test

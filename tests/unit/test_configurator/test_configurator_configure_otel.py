@@ -63,7 +63,6 @@ class TestConfiguratorConfigureOtelComponents:
         mock_init_logging.assert_called_once_with(
             {},
             mock_resource,
-            setup_logging_handler=False,
         )
         mock_config_propagator.assert_called_once()
         mock_config_response_propagator.assert_called_once()

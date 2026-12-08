@@ -1,2 +1,2 @@
-opentelemetry-instrumentation-aws-lambda == 0.66b2
+opentelemetry-instrumentation-aws-lambda == 0.67b1
 opentelemetry-propagator-aws-xray == 1.0.2

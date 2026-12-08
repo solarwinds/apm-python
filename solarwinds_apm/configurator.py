@@ -10,8 +10,6 @@ import math
 import os
 
 from opentelemetry import trace
-from opentelemetry._logs import set_logger_provider
-from opentelemetry._logs._internal import NoOpLoggerProvider
 from opentelemetry.environment_variables import (
     OTEL_METRICS_EXPORTER,
     OTEL_PROPAGATORS,
@@ -19,8 +17,8 @@ from opentelemetry.environment_variables import (
 from opentelemetry.instrumentation.propagators import (
     set_global_response_propagator,
 )
-from opentelemetry.metrics import set_meter_provider
-from opentelemetry.metrics._internal import NoOpMeterProvider
+from opentelemetry.logs import NoOpLoggerProvider, set_logger_provider
+from opentelemetry.metrics import NoOpMeterProvider, set_meter_provider
 from opentelemetry.propagate import set_global_textmap
 from opentelemetry.propagators.composite import CompositePropagator
 from opentelemetry.sdk._configuration import (
@@ -130,10 +128,10 @@ class SolarWindsConfigurator(_OTelSDKConfigurator):
         )
 
         # Initialize LoggerProvider, log processors, and log exporters.
-        # As of OTel 1.40.0, auto-instrumentation of Python logging (setup_logging_handler)
-        # is handled by opentelemetry-instrumentation-logging via instrumentation, not by the
-        # deprecated LoggingHandler in the SDK. So we pass _init_logging false.
-        _init_logging(log_exporters, resource, setup_logging_handler=False)
+        # As of OTel 1.40.0, auto-instrumentation of Python logging is
+        # handled by opentelemetry-instrumentation-logging via
+        # instrumentation. SDK's LoggingHandler was removed in OTel 1.46.0.
+        _init_logging(log_exporters, resource)
 
         # Set up additional custom SW components
         self._configure_service_entry_span_processor()

@@ -60,6 +60,11 @@ jobs:
           - py3.14-debian12
           - py3.14-debian13
           - py3.14-alpine3.23
+          - py3.15-amazon2023-arm64
+          - py3.15-amazon2023-x86-64
+          - py3.15-debian12
+          - py3.15-debian13
+          - py3.15-alpine3.23
         arch:
           - x64
           - arm64
@@ -98,11 +103,23 @@ jobs:
             image: python:3.14-trixie
           - hostname: py3.14-alpine3.23
             image: python:3.14-alpine3.23
+          - hostname: py3.15-amazon2023-arm64
+            image: amazon/aws-lambda-python:3.15-arm64
+          - hostname: py3.15-amazon2023-x86-64
+            image: amazon/aws-lambda-python:3.15-x86_64
+          - hostname: py3.15-debian12
+            image: python:3.15-bookworm
+          - hostname: py3.15-debian13
+            image: python:3.15-trixie
+          - hostname: py3.15-alpine3.23
+            image: python:3.15-alpine3.23
         exclude:
           # JavaScript Actions (checkout) in Alpine are supported only on x64.
           - hostname: py3.13-alpine3.23
             arch: arm64
           - hostname: py3.14-alpine3.23
+            arch: arm64
+          - hostname: py3.15-alpine3.23
             arch: arm64
           # Mutual excludes for arch-specific Amazon hosts
           - hostname: py3.13-amazon2023-arm64
@@ -112,6 +129,10 @@ jobs:
           - hostname: py3.14-amazon2023-arm64
             arch: x64
           - hostname: py3.14-amazon2023-x86-64
+            arch: arm64
+          - hostname: py3.15-amazon2023-arm64
+            arch: x64
+          - hostname: py3.15-amazon2023-x86-64
             arch: arm64
     container:
       image: "${{ matrix.image }}"
