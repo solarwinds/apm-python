@@ -6,7 +6,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased](https://github.com/solarwinds/apm-python/compare/rel-8.1.0...HEAD)
 
-## [8.1.0.0](https://github.com/solarwinds/apm-python/releases/tag/rel-8.1.0) - 2026-12-09
+## [8.1.0](https://github.com/solarwinds/apm-python/releases/tag/rel-8.1.0) - 2026-12-10
 
 ### Changed
 
