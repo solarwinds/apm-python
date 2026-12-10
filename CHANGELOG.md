@@ -4,9 +4,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased](https://github.com/solarwinds/apm-python/compare/rel-8.0.0...HEAD)
+## [Unreleased](https://github.com/solarwinds/apm-python/compare/rel-8.1.0...HEAD)
 
-## [8.0.0](https://github.com/solarwinds/apm-python/releases/tag/rel-8.0.0) - 2027-11-17
+## [8.1.0.0](https://github.com/solarwinds/apm-python/releases/tag/rel-8.1.0) - 2026-12-09
+
+### Changed
+
+- Fixed context cleanup by HTTP Sampler and UAMS detector ([#921](https://github.com/solarwinds/apm-python/pull/921))
+- Hardened x-trace-options header check ([#922](https://github.com/solarwinds/apm-python/pull/922))
+- Upgraded to opentelemetry-resource-detector-azure 0.4.0 ([#946](https://github.com/solarwinds/apm-python/pull/946))
+- Upgraded to OTel Python 1.46.1/0.67b1, including Logs SDK stabilization and Python 3.15 support ([#953](https://github.com/solarwinds/apm-python/pull/953))
+
+## [8.0.0](https://github.com/solarwinds/apm-python/releases/tag/rel-8.0.0) - 2026-11-17
 
 ### Changed
 - Upgraded to OTel Python 1.45.2/0.66b2 ([#918](https://github.com/solarwinds/apm-python/pull/918))
