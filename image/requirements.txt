@@ -33,7 +33,7 @@ opentelemetry-instrumentation-celery==0.67b1
 opentelemetry-instrumentation-click==0.67b1
 opentelemetry-instrumentation-confluent-kafka==0.67b1
 opentelemetry-instrumentation-dbapi==0.67b1
-opentelemetry-instrumentation-django==0.67b1
+opentelemetry-instrumentation-django==0.67b2
 opentelemetry-instrumentation-falcon==0.67b1
 opentelemetry-instrumentation-fastapi==0.67b1
 opentelemetry-instrumentation-flask==0.67b1
