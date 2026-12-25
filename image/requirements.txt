@@ -49,7 +49,7 @@ opentelemetry-instrumentation-psycopg==0.67b1
 opentelemetry-instrumentation-psycopg2==0.67b1
 opentelemetry-instrumentation-pymemcache==0.67b1
 opentelemetry-instrumentation-pymongo==0.67b1
-opentelemetry-instrumentation-pymysql==0.67b1
+opentelemetry-instrumentation-pymysql==0.67b2
 opentelemetry-instrumentation-pyramid==0.67b1
 opentelemetry-instrumentation-redis==0.67b1
 opentelemetry-instrumentation-remoulade==0.67b1
