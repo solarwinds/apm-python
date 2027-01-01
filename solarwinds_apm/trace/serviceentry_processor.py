@@ -90,7 +90,7 @@ class ServiceEntrySpanProcessor(SpanProcessor):
         3. AWS_LAMBDA_FUNCTION_NAME
         4. Any instrumentor-set span attributes for HTTP
         5. Span name (default)
-        6. "other" (when the transaction name pool limit reached at span _on_ending)
+        6. "other" (when the transaction name pool limit is reached at span _on_ending)
 
         If entry span, caches it in context for custom transaction naming.
 
@@ -161,7 +161,7 @@ class ServiceEntrySpanProcessor(SpanProcessor):
         This is called before the span becomes immutable, allowing us to update
         the transaction name attribute with the final pool-registered version.
 
-        See span on_start for order of precendence for transaction name setting.
+        See span on_start for order of precedence for transaction name setting.
         If transaction name pool limit is reached here at _on_ending, then
         name is set here as "other".
 
@@ -216,7 +216,7 @@ class ServiceEntrySpanProcessor(SpanProcessor):
             span.context
         )
         # Retrieve the token corresponding to this trace/span id,
-        # reset its context (detach), and removes token from APM's cache
+        # reset its context (detach), and remove token from APM's cache
         token = self.context_tokens.pop(entry_trace_span_id, None)
         if token is None:
             logger.debug(
